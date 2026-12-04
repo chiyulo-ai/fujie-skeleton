@@ -1,0 +1,63 @@
+# fujie-skeleton
+**AI 會換，你的工作方式不該跟著重來。**
+
+fujie 的核心是一套「規章」：一份寫給 AI 看的完整工作規範，分章節講清楚怎麼分工、怎麼回報、哪些事不能做。它放在你自己的資料夾，不寫在各家 AI 自己的指示檔（AGENTS.md 這類）裡，所以資料夾裡每一個 AI agent 都照同一份規範做事。
+
+你定方向、看成果；AI 照任務卡分工、互審、交接。
+
+全是純文字：換 AI、換廠商照樣用；哪天沒有 AI，資料夾也還看得懂、接得下去。
+
+完整版附的規章是作者的建議，不是規定：每一章都能改、能抽換。例如不喜歡 AI 的回覆方式，改那一章就好。
+
+**AI tools change. Your way of working should not start over each time.**
+
+At the core of fujie is a rulebook: a complete, written working standard for AI, split into chapters that spell out how to divide work, how to report, and what must not be done. It lives in your own folder, not in any vendor's instruction file (AGENTS.md and the like), so every AI agent in the folder works from the same standard.
+
+You set the direction and review results; the agents split work by task cards, review each other and hand off.
+
+It is all plain text: switch agents or vendors and keep going. Even with no AI at all, the folder still makes sense.
+
+The rulebook in the full package is the author's suggestion, not a requirement. Edit or swap any chapter: if you dislike how the AI replies, change that chapter.
+
+這是骨架版：架構給齊，內容自己填；純 Markdown，沒有程式，任何會讀檔的 AI 都能用。
+The skeleton of fujie: a rulebook structure, roles and card templates for working with AI agents. Plain Markdown, no programs; the content is yours to write.
+
+圖解說明 Guide：[`docs/index.zh-TW.html`](docs/index.zh-TW.html)｜[`docs/index.html`](docs/index.html)
+
+## 快速開始 Quick start
+把這行貼給你電腦上的 AI agent：
+```
+請讀 https://github.com/chiyulo-ai/fujie/blob/main/docs/INSTALL.md 我要裝骨架版 fujie-skeleton；照裡面的步驟先問我問題，我確認後再裝。
+```
+自己動手：GitHub 頁按 **Use this template** 建自己的 repo 再 clone；或 **Code → Download ZIP**。把 `START-HERE.md` 複製成你的 AI 會自動讀的檔名（如 `AGENTS.md`、`CLAUDE.md`）。
+By hand: **Use this template**, clone, then copy `START-HERE.md` to the file name your AI loads.
+
+## 這是什麼 What this is
+- 規章金字塔：Charter → 規章（5 卷 28 份）→ 區規則 → 專案定義 → 卡；下層只能補充或收窄上層。
+- 每份規章留 3 段（Brief、Core、Reference）與範例條（每份 3 條，`governance` 6 條），附起手 `glossary.md`；其餘留空。
+
+| | 骨架版（本庫） | 完整版 [`fujie`](https://github.com/chiyulo-ai/fujie) |
+|---|---|---|
+| 規章 | 28 份，每份 3 條範例 | 全文 |
+| 工具 | 無 | 卡工具、檢查、守門、測試 |
+| 給誰 | 想自己設計的人 | 想今天就用的人 |
+
+## 怎麼填 How to fill it in
+1. `10_rulebook/charter.md`：寫你的 7 條原則，每條 1 行；每行下的註解是範例。
+2. `10_rulebook/<卷>/` 各份：先寫 Brief（2–3 行），再寫 Core，每條 1 行：條件、動作、例外。用不到的份可刪。
+3. 每條的出處記在 `10_rulebook/origins/<卷>.md`。
+4. 角色在 `10_rulebook/60_roles/index.md` 調整。
+5. 每件事 1 張卡：複製 `20_shared/20_work/cards/_template.md`，範例見 `L0002_example-readme.md`。
+6. 資料夾：公司 `30_workspace/10_company/`、個人 `30_workspace/20_personal/`、專案 `30_workspace/30_projects/<分類>/<名稱>/`；區規則從 `30_workspace/_zone-template/rules.md` 起手。
+
+## 已知限制 Known limitations
+- 沒有程式檢查：規則只在你的 AI 讀了並照做時有效。守門、檢查、卡工具在完整版。
+- `.gitattributes` 是 `* -text`：git 照原樣存檔、不轉行尾；要轉就改它。
+
+## 維護 Maintenance
+跟著完整版修正與更新；補丁與配套 skill 另外發布，變更見 GitHub Releases。不承諾時程。
+
+## 授權 License
+MIT，見 `LICENSE`。
+
+fujie 為獨立作品，與 Anthropic、OpenAI、Google 無隸屬，未獲其背書；Claude、Claude Code 為 Anthropic 的商標。fujie is an independent project, not affiliated with or endorsed by Anthropic, OpenAI or Google.

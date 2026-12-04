@@ -1,0 +1,14 @@
+{
+  "commands": {
+    "build": null,
+    "run": null,
+    "test": null
+  },
+  "checks": [
+    {
+      "id": "S1",
+      "what": "<a rule a program can check true or false>",
+      "verify": "<how: command or script>"
+    }
+  ]
+}
