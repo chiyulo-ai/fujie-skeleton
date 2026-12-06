@@ -55,7 +55,8 @@ Which of the three packages to pick: see the [`fujie` README](https://github.com
 - `.gitattributes` 是 `* -text`：git 照原樣存檔、不轉行尾；要轉就改它。
 
 ## 維護 Maintenance
-跟著完整版修正與更新；補丁與配套 skill 另外發布，變更見 [`CHANGELOG.md`](CHANGELOG.md) 與 GitHub Releases。不承諾時程。
+跟著完整版修正與更新；補丁與配套 skill 另外發布，變更見 [`CHANGELOG.md`](CHANGELOG.md) 與 GitHub Releases。維護說法見 [fujie 的 `CONTRIBUTING.md`](https://github.com/chiyulo-ai/fujie/blob/main/CONTRIBUTING.md)。
+Follows the full edition; patches and companion skills are released separately, see [`CHANGELOG.md`](CHANGELOG.md) and GitHub Releases. Maintenance terms: [fujie's `CONTRIBUTING.md`](https://github.com/chiyulo-ai/fujie/blob/main/CONTRIBUTING.md).
 
 ## 授權 License
 MIT，見 `LICENSE`；外部來源與商標說明見 `NOTICE.md`。
