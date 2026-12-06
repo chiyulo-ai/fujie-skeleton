@@ -51,7 +51,7 @@ By hand: **Use this template** and clone (no GitHub account: `git clone https://
 2. `10_rulebook/<卷>/` 各份：先寫 Brief（2–3 行），再寫 Core，每條 1 行：條件、動作、例外。用不到的份可刪；刪了就跑 `python 20_shared/30_tools/check/check.py --parts N`（N 是剩下的份數）。
 3. 每條的出處記在 `10_rulebook/origins/<卷>.md`。
 4. 角色在 `10_rulebook/60_roles/index.md` 調整。
-5. 每件事 1 張卡：複製 `20_shared/20_work/cards/_template.md`，範例見 `L0002_example-readme.md`。
+5. 每件事 1 張卡：複製 `20_shared/20_work/cards/_template.md`，範例見 `L0002_example-readme.md`；卡號往上編（L0003…），檔名 `<id>_<name>.md`，檔頭的 `<…>` 佔位要填完，不然自檢 FAIL。
 6. 資料夾：公司 `30_workspace/10_company/`、個人 `30_workspace/20_personal/`、專案 `30_workspace/30_projects/<分類>/<名稱>/`；區規則從 `30_workspace/_zone-template/rules.md` 起手。
 
 ## 已知限制 Known limitations
