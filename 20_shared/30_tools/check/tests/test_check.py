@@ -52,6 +52,14 @@ class CheckTest(unittest.TestCase):
         self.assertEqual(code, 1)
         self.assertIn("missing.md", out)
 
+    def test_broken_html_href_fails(self):
+        (self.root / "docs").mkdir()
+        (self.root / "docs" / "index.html").write_text('<a href="https://x.invalid/">a</a><a href="gone.html">b</a>\n', encoding="utf-8")
+        code, out = run(self.root)
+        self.assertEqual(code, 1)
+        self.assertIn("gone.html", out)
+        self.assertNotIn("x.invalid", out)
+
     def test_external_and_placeholder_links_ignored(self):
         (self.root / "START-HERE.md").write_text("[a](https://x.invalid/) [b](#top) [c](<project>/a.md)\n", encoding="utf-8")
         self.assertEqual(run(self.root)[0], 0)

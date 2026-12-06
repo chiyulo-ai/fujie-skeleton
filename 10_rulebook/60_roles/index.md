@@ -24,4 +24,4 @@ Example division of work. Keep the roles you need; add your own.
 | — | external role (on trial) | A role someone else built online, during trial |
 
 - A role file says how the role works and where to look. Obligations and permissions are rules: they live in the rulebook, not here.
-- 1 role file per role, e.g. `lead.md`, `builder.md`: purpose, inputs, steps, what it delivers.
+- When you add role files, 1 per role (e.g. `lead.md`): purpose, inputs, steps, what it delivers. This skeleton ships none.

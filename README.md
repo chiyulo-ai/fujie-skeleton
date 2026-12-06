@@ -35,16 +35,10 @@ By hand: **Use this template** and clone (no GitHub account: `git clone https://
 ## 這是什麼 What this is
 - 規章金字塔：Charter → 規章（5 卷 28 份）→ 區規則 → 專案定義 → 卡；下層只能補充或收窄上層。
 - 每份規章留 3 段（Brief、Core、Reference）與範例條（每份 3 條，`governance` 6 條），附起手 `glossary.md`；其餘留空。
-- 範例條與完整版 `fujie` 同文，刻意差異只有：去掉 `〔check: …〕`、`〔guard: …〕` 標記，去掉指向設定表與本包沒有的條號（如 nm-09）；因為骨架沒有規則檢查工具與設定表（只附無依賴自檢 `check.py`）。上次對照：2026-12-06。
+- 範例條與完整版 `fujie` 同文，刻意差異只有：去掉 `〔check: …〕`、`〔guard: …〕` 標記，去掉指向設定表與本包沒有的條號（如 nm-09）；依賴卡工具與角色檔的句子改成手動版（wf-01、`60_roles/index.md`）；因為骨架沒有規則檢查工具與設定表（只附無依賴自檢 `check.py`）。上次對照：2026-12-06。
 
-方案一覽：chiyulo-ai 下 3 包，選 1 包就能用。
-
-| | 骨架版（本庫） | 完整版 [`fujie`](https://github.com/chiyulo-ai/fujie) | Claude Code 選配層 [`fujie-claude-code`](https://github.com/chiyulo-ai/fujie-claude-code) |
-|---|---|---|---|
-| 規章 | 28 份，每份 3 條範例 | 全文 | 無（用 fujie 的） |
-| 工具 | 只附無依賴自檢 `check.py` | 卡工具、檢查、守門、測試 | 啟動器、hooks、看門、設定表 |
-| 單獨能用 | 是 | 是 | 否，疊在 fujie 上 |
-| 給誰 | 想自己設計的人 | 想今天就用的人 | 用 Claude Code 的 fujie 使用者 |
+3 包怎麼選見完整版 [`fujie` 的 README](https://github.com/chiyulo-ai/fujie/blob/main/README.md)。
+Which of the three packages to pick: see the [`fujie` README](https://github.com/chiyulo-ai/fujie/blob/main/README.md).
 
 ## 怎麼填 How to fill it in
 1. `10_rulebook/charter.md`：寫你的 7 條原則，每條 1 行；每行下的註解是範例。

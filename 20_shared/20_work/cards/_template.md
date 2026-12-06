@@ -5,7 +5,7 @@ title: <title>
 kind: task
 status: todo
 owner:
-rules: [<volume/part>, ...]
+rules: [<volume/part, 例 general/expression>, ...]
 created: <YYYY-MM-DD>
 ---
 ## Goal

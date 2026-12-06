@@ -11,7 +11,7 @@ verified: {by: none, at: none}
 (2–3 lines: what this part governs.)
 
 ## Core
-- **wf-01** 1 task card per independently acceptable matter; 1 project card per project and subproject; 1 lead card each for the lead and every sub-lead. Cards are created only through the numbering tool.
+- **wf-01** 1 task card per independently acceptable matter; 1 project card per project and subproject; 1 lead card each for the lead and every sub-lead. Create a card by copying `20_shared/20_work/cards/_template.md`; assign the next number by hand.
 - **wf-02** A card must have Goal, Done when, Scope, State; front matter states which rulebook parts to read. Format per Reference.
 - **wf-05** Start only once agreed. Choose the approach for new things by size (Reference); write no product code before it is settled.
 - **wf-06** (Your rule: condition, action, exception.)

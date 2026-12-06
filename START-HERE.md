@@ -9,7 +9,7 @@ Read in this order:
 4. The `## Brief` of every part in `10_rulebook/<volume>/*.md`
 5. The `## Core` of the parts your card lists in `rules`
 6. Area rules: `30_workspace/<area>/rules.md`, if any
-7. Project definition: `30_workspace/30_projects/<project>/definition.md`
+7. Project definition: `30_workspace/30_projects/<category>/<project>/definition.md`
 8. Your card: `20_shared/20_work/cards/<id>_<name>.md`
 
 Lower levels only add to or narrow higher ones. Write progress into the card's State, not only the chat.
