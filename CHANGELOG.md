@@ -9,9 +9,10 @@ One section per release, newest first. Each has: changes, migration steps, known
 
 ## 未發布 Unreleased
 ### 變更 Changes
-- 新增 `CHANGELOG.md`（本檔）。原因：使用者 2026-12-06 10:02 要每個大改動記原因與變更紀錄；本包原本沒有變更紀錄。
+- 新增 `CHANGELOG.md`（本檔）。原因：每個大改動要記原因與變更紀錄；本包原本沒有變更紀錄。
 - 新增 `.gitignore`（OS 雜檔、scratch、`__pycache__/`、`*.log`）。原因：3 包中本包與 fujie-claude-code 沒有 ignore 檔，日後易誤提交雜檔。
-- `README.md` 方案比較表改列 3 包（加 fujie-claude-code 欄與「單獨能用」列）。原因：使用者 2026-12-06 09:57 定 3 包全列；原表只比骨架與完整版。
+- `README.md` 方案比較表改列 3 包（加 fujie-claude-code 欄與「單獨能用」列）。原因：3 包定案全列；原表只比骨架與完整版。
+- `CHANGELOG.md` 原因欄去掉日期時刻與引述，改寫成通用原因。原因：公開包不留維護者私人對話紀錄。
 - 新增 `20_shared/30_tools/check/`：唯讀自檢腳本（只用 Python 標準庫）查相對連結、`10_rulebook/`、`20_shared/` 的 front matter 與規章段落、規章 28 份；附 README 與 10 個測試（含失敗反例）。原因：本包原本 0 測試，改動後沒有東西能抓死連結或缺檔頭（backlog #18）。
 - `START-HERE.md` 閱讀順序加 `10_rulebook/glossary.md`、`10_rulebook/60_roles/index.md`。原因：與 `README.md` 填寫步驟一致（backlog #17）。
 - `README.md` 加 1 行：範例條與 fujie 同文，刻意差異只有去掉檢查標記、設定表指向與本包沒有的條號。原因：14 條範例條與 fujie 字面不同，對照後判為刻意，不是漂移（backlog #16）。
