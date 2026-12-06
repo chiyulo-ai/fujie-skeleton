@@ -35,6 +35,7 @@ By hand: **Use this template**, clone, then copy `START-HERE.md` to the file nam
 ## 這是什麼 What this is
 - 規章金字塔：Charter → 規章（5 卷 28 份）→ 區規則 → 專案定義 → 卡；下層只能補充或收窄上層。
 - 每份規章留 3 段（Brief、Core、Reference）與範例條（每份 3 條，`governance` 6 條），附起手 `glossary.md`；其餘留空。
+- 範例條與完整版 `fujie` 同文，刻意差異只有：去掉 `〔check: …〕`、`〔guard: …〕` 標記，去掉指向設定表與本包沒有的條號（如 nm-09）；因為骨架沒有檢查工具與設定表。上次對照：2026-12-06。
 
 方案一覽：chiyulo-ai 下 3 包，選 1 包就能用。
 
@@ -54,13 +55,13 @@ By hand: **Use this template**, clone, then copy `START-HERE.md` to the file nam
 6. 資料夾：公司 `30_workspace/10_company/`、個人 `30_workspace/20_personal/`、專案 `30_workspace/30_projects/<分類>/<名稱>/`；區規則從 `30_workspace/_zone-template/rules.md` 起手。
 
 ## 已知限制 Known limitations
-- 沒有程式檢查：規則只在你的 AI 讀了並照做時有效。守門、檢查、卡工具在完整版。
+- 沒有規則的程式檢查：規則只在你的 AI 讀了並照做時有效；`20_shared/30_tools/check/check.py` 只查連結、檔頭、份數。守門、檢查、卡工具在完整版。
 - `.gitattributes` 是 `* -text`：git 照原樣存檔、不轉行尾；要轉就改它。
 
 ## 維護 Maintenance
 跟著完整版修正與更新；補丁與配套 skill 另外發布，變更見 [`CHANGELOG.md`](CHANGELOG.md) 與 GitHub Releases。不承諾時程。
 
 ## 授權 License
-MIT，見 `LICENSE`。
+MIT，見 `LICENSE`；外部來源與商標說明見 `NOTICE.md`。
 
 fujie 為獨立作品，與 Anthropic、OpenAI、Google 無隸屬，未獲其背書；Claude、Claude Code 為 Anthropic 的商標。fujie is an independent project, not affiliated with or endorsed by Anthropic, OpenAI or Google.

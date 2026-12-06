@@ -12,6 +12,10 @@ One section per release, newest first. Each has: changes, migration steps, known
 - 新增 `CHANGELOG.md`（本檔）。原因：使用者 2026-12-06 10:02 要每個大改動記原因與變更紀錄；本包原本沒有變更紀錄。
 - 新增 `.gitignore`（OS 雜檔、scratch、`__pycache__/`、`*.log`）。原因：3 包中本包與 fujie-claude-code 沒有 ignore 檔，日後易誤提交雜檔。
 - `README.md` 方案比較表改列 3 包（加 fujie-claude-code 欄與「單獨能用」列）。原因：使用者 2026-12-06 09:57 定 3 包全列；原表只比骨架與完整版。
+- 新增 `20_shared/30_tools/check/`：唯讀自檢腳本（只用 Python 標準庫）查相對連結、`10_rulebook/`、`20_shared/` 的 front matter 與規章段落、規章 28 份；附 README 與 10 個測試（含失敗反例）。原因：本包原本 0 測試，改動後沒有東西能抓死連結或缺檔頭（backlog #18）。
+- `START-HERE.md` 閱讀順序加 `10_rulebook/glossary.md`、`10_rulebook/60_roles/index.md`。原因：與 `README.md` 填寫步驟一致（backlog #17）。
+- `README.md` 加 1 行：範例條與 fujie 同文，刻意差異只有去掉檢查標記、設定表指向與本包沒有的條號。原因：14 條範例條與 fujie 字面不同，對照後判為刻意，不是漂移（backlog #16）。
+- 新增 `NOTICE.md`：外部來源指到 fujie 的 `NOTICE.md`，商標與隸屬說明與 fujie 同文；`README.md` 授權段指向它。原因：3 包的商標說法不一（backlog #19）。
 
 ### 遷移步驟 Migration steps
 - 已用本模板建好自己 repo 的人：不必做事。只有新增檔與說明改動，規章、範本沒變；要 `.gitignore` 就自己複製過去。
