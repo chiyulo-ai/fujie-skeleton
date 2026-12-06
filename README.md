@@ -19,8 +19,8 @@ It is all plain text: switch agents or vendors and keep going. Even with no AI a
 
 The rulebook in the full package is the author's suggestion, not a requirement. Edit or swap any chapter: if you dislike how the AI replies, change that chapter.
 
-這是骨架版：架構給齊，內容自己填；純 Markdown，沒有程式，任何會讀檔的 AI 都能用。
-The skeleton of fujie: a rulebook structure, roles and card templates for working with AI agents. Plain Markdown, no programs; the content is yours to write.
+這是骨架版：架構給齊，內容自己填；純 Markdown，只附無依賴自檢 `check.py`，任何會讀檔的 AI 都能用。
+The skeleton of fujie: a rulebook structure, roles and card templates for working with AI agents. Plain Markdown with one dependency-free self-check, `check.py`; the content is yours to write.
 
 圖解說明 Guide：[`docs/index.zh-TW.html`](docs/index.zh-TW.html)｜[`docs/index.html`](docs/index.html)
 
