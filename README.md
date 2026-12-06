@@ -48,7 +48,7 @@ By hand: **Use this template**, clone, then copy `START-HERE.md` to the file nam
 
 ## 怎麼填 How to fill it in
 1. `10_rulebook/charter.md`：寫你的 7 條原則，每條 1 行；每行下的註解是範例。
-2. `10_rulebook/<卷>/` 各份：先寫 Brief（2–3 行），再寫 Core，每條 1 行：條件、動作、例外。用不到的份可刪。
+2. `10_rulebook/<卷>/` 各份：先寫 Brief（2–3 行），再寫 Core，每條 1 行：條件、動作、例外。用不到的份可刪；刪了就跑 `python 20_shared/30_tools/check/check.py --parts N`（N 是剩下的份數）。
 3. 每條的出處記在 `10_rulebook/origins/<卷>.md`。
 4. 角色在 `10_rulebook/60_roles/index.md` 調整。
 5. 每件事 1 張卡：複製 `20_shared/20_work/cards/_template.md`，範例見 `L0002_example-readme.md`。
