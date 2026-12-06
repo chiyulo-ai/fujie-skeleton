@@ -36,11 +36,14 @@ By hand: **Use this template**, clone, then copy `START-HERE.md` to the file nam
 - 規章金字塔：Charter → 規章（5 卷 28 份）→ 區規則 → 專案定義 → 卡；下層只能補充或收窄上層。
 - 每份規章留 3 段（Brief、Core、Reference）與範例條（每份 3 條，`governance` 6 條），附起手 `glossary.md`；其餘留空。
 
-| | 骨架版（本庫） | 完整版 [`fujie`](https://github.com/chiyulo-ai/fujie) |
-|---|---|---|
-| 規章 | 28 份，每份 3 條範例 | 全文 |
-| 工具 | 無 | 卡工具、檢查、守門、測試 |
-| 給誰 | 想自己設計的人 | 想今天就用的人 |
+方案一覽：chiyulo-ai 下 3 包，選 1 包就能用。
+
+| | 骨架版（本庫） | 完整版 [`fujie`](https://github.com/chiyulo-ai/fujie) | Claude Code 選配層 [`fujie-claude-code`](https://github.com/chiyulo-ai/fujie-claude-code) |
+|---|---|---|---|
+| 規章 | 28 份，每份 3 條範例 | 全文 | 無（用 fujie 的） |
+| 工具 | 無 | 卡工具、檢查、守門、測試 | 啟動器、hooks、看門、設定表 |
+| 單獨能用 | 是 | 是 | 否，疊在 fujie 上 |
+| 給誰 | 想自己設計的人 | 想今天就用的人 | 用 Claude Code 的 fujie 使用者 |
 
 ## 怎麼填 How to fill it in
 1. `10_rulebook/charter.md`：寫你的 7 條原則，每條 1 行；每行下的註解是範例。
@@ -55,7 +58,7 @@ By hand: **Use this template**, clone, then copy `START-HERE.md` to the file nam
 - `.gitattributes` 是 `* -text`：git 照原樣存檔、不轉行尾；要轉就改它。
 
 ## 維護 Maintenance
-跟著完整版修正與更新；補丁與配套 skill 另外發布，變更見 GitHub Releases。不承諾時程。
+跟著完整版修正與更新；補丁與配套 skill 另外發布，變更見 [`CHANGELOG.md`](CHANGELOG.md) 與 GitHub Releases。不承諾時程。
 
 ## 授權 License
 MIT，見 `LICENSE`。
