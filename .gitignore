@@ -5,8 +5,6 @@ desktop.ini
 
 # regenerable / temporary (same lines as fujie .gitignore)
 scratch/
-20_shared/20_work/scratch/
-20_shared/90_trash/
 __pycache__/
 *.pyc
 *.log
