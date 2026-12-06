@@ -29,8 +29,8 @@ The skeleton of fujie: a rulebook structure, roles and card templates for workin
 ```
 請讀 https://github.com/chiyulo-ai/fujie/blob/main/docs/INSTALL.md 我要裝骨架版 fujie-skeleton；照裡面的步驟先問我問題，我確認後再裝。
 ```
-自己動手：GitHub 頁按 **Use this template** 建自己的 repo 再 clone；或 **Code → Download ZIP**。把 `START-HERE.md` 複製成你的 AI 會自動讀的檔名（如 `AGENTS.md`、`CLAUDE.md`）。
-By hand: **Use this template**, clone, then copy `START-HERE.md` to the file name your AI loads.
+自己動手：GitHub 頁按 **Use this template** 建自己的 repo 再 clone；沒有 GitHub 帳號就 `git clone https://github.com/chiyulo-ai/fujie-skeleton.git`，或 **Code → Download ZIP**。把 `START-HERE.md` 複製成你的 AI 會自動讀的檔名（如 `AGENTS.md`、`CLAUDE.md`）。
+By hand: **Use this template** and clone (no GitHub account: `git clone https://github.com/chiyulo-ai/fujie-skeleton.git`), then copy `START-HERE.md` to the file name your AI loads.
 
 ## 這是什麼 What this is
 - 規章金字塔：Charter → 規章（5 卷 28 份）→ 區規則 → 專案定義 → 卡；下層只能補充或收窄上層。
