@@ -17,6 +17,8 @@ One section per release, newest first. Each has: changes, migration steps, known
 - `START-HERE.md` 閱讀順序加 `10_rulebook/glossary.md`、`10_rulebook/60_roles/index.md`。原因：與 `README.md` 填寫步驟一致（backlog #17）。
 - `README.md` 加 1 行：範例條與 fujie 同文，刻意差異只有去掉檢查標記、設定表指向與本包沒有的條號。原因：14 條範例條與 fujie 字面不同，對照後判為刻意，不是漂移（backlog #16）。
 - 新增 `NOTICE.md`：外部來源指到 fujie 的 `NOTICE.md`，商標與隸屬說明與 fujie 同文；`README.md` 授權段指向它。原因：3 包的商標說法不一（backlog #19）。
+- 自檢 `check.py`：卡檔頭留 `<…>` 佔位時列 FAIL，範本本身略過（commit 16cacd2）。原因：照範本複製後忘了填，自檢原本仍 OK。
+- `README.md` 統一寫只附無依賴自檢；刪份後改跑 `check.py --parts N`；補字面 `git clone` 指令、卡號與檔名格式、第一句範例（commit 3517669、589133d、c632f7d、3a4ecbd、ae781cd、5bdbe5e）。原因：照 README 實走時有落差。
 
 ### 遷移步驟 Migration steps
 - 已用本模板建好自己 repo 的人：不必做事。只有新增檔與說明改動，規章、範本沒變；要 `.gitignore` 就自己複製過去。
