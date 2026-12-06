@@ -170,10 +170,11 @@ footer { border-top: 1px solid var(--line); padding: 28px 0 48px; color: var(--m
 <div class="two">
   <div class="card"><h3>適合</h3>
     <ul>
+      <li>作者本人，以及已在用 CLI 型 AI agent（Claude Code、Codex CLI 等）的台灣進階使用者</li>
       <li>1 個人同時用多個 AI agent，要長期可交接</li>
       <li>要做和審分開、紅線有人管</li>
       <li>資料要留很久，想用純文字、不綁廠牌</li>
-      <li>不必會寫程式；安裝與日常操作交給 AI</li>
+      <li>不必寫程式，但要會開終端機、看懂 AI 回報；安裝與日常操作交給 AI</li>
       <li>（在終端機開 Claude Code 的話，可再用 Remote Control 從手機或別台電腦的網頁看畫面、接著下指令）</li>
     </ul></div>
   <div class="card"><h3>不適合</h3>
@@ -226,7 +227,7 @@ footer { border-top: 1px solid var(--line); padding: 28px 0 48px; color: var(--m
 </ul>
 <p>於是 AI 之間會派工、審核、互審、執行、交接；你不必盯過程，狀態都寫在卡上，隨時打開 <code>20_shared/20_work/cards/</code> 看。</p>
 <p>遇到花錢、對外發布、推送到網路、不可逆刪改，AI 會停下來問你，你單次同意才做。成果不滿意就退回，理由寫在卡上，AI 照理由補件。</p>
-<p class="note">骨架版沒有工具程式，上面的流程照規章與卡範本手動跑；要程式守門與檢查請用完整版。</p>
+<p class="note">骨架版只附無依賴自檢 <code>check.py</code>，沒有卡工具，上面的流程照規章與卡範本手動跑；要程式守門與檢查請用完整版。</p>
 </section>
 
 <section id="mine" aria-labelledby="h-mine">
@@ -254,7 +255,7 @@ footer { border-top: 1px solid var(--line); padding: 28px 0 48px; color: var(--m
 
 <section id="rules" aria-labelledby="h-rules">
 <h2 id="h-rules">規章各檔重點</h2>
-<p class="note">取自本包各檔開頭的 Brief 前 2 句，規章原文為英文。骨架的 Brief 留空給你寫；各檔重點見完整版說明頁。</p>
+<p class="note">每檔 1 句中文重點，摘自本包各檔開頭的 Brief；規章條文原文為英文。骨架的 Brief 留空給你寫；各檔重點見完整版說明頁。</p>
 <h3>00_general 通則</h3>
 <div class="table-wrap">
 <table class="rules">
@@ -350,7 +351,7 @@ cd my-crew</code></pre></div>
   <tbody>
     <tr><th scope="row"><code>fujie</code></th><td>完整版：規章全文、設定表、命令列工具、skill、測試、卡範本、本頁。公司夾、個人夾、專案夾只附空夾＋README。</td><td>想照現成做法直接用的人</td></tr>
     <tr><th scope="row"><code>fujie-claude-code</code></th><td>選配：Claude Code 的啟動器、hook、看門程式與設定表，疊在完整版上。</td><td>用 Claude Code 的人</td></tr>
-    <tr><th scope="row"><code>fujie-skeleton</code></th><td>骨架版：規章架構與幾條示範、角色表、卡範本、空夾。沒有工具程式。template repo。</td><td>想自己重新架構、自己填的人</td></tr>
+    <tr><th scope="row"><code>fujie-skeleton</code></th><td>骨架版：規章架構與幾條示範、角色表、卡範本、空夾。只附無依賴自檢 <code>check.py</code>。template repo。</td><td>想自己重新架構、自己填的人</td></tr>
   </tbody>
 </table>
 </div>
@@ -391,7 +392,7 @@ cd my-crew</code></pre></div>
 <p>要快速平行產出選 Projects；要可追溯、做和審分開、紅線有人管、不綁廠牌選 fujie；兩者可並用。逐項對照見 <a href="https://github.com/chiyulo-ai/fujie/blob/main/docs/claude-projects.zh-TW.html">claude-projects.zh-TW.html</a>（完整版的 <code>docs/</code>）。</p>
 </section>
 
-<p class="note">骨架版沒有工具程式；下面的已知限制多數講的是完整版的工具。</p>
+<p class="note">骨架版只附無依賴自檢 <code>check.py</code>；下面的已知限制多數講的是完整版的工具。</p>
 <section id="limits" aria-labelledby="h-limits">
 <h2 id="h-limits">已知限制</h2>
 <ul>

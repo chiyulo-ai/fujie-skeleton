@@ -170,10 +170,11 @@ footer { border-top: 1px solid var(--line); padding: 28px 0 48px; color: var(--m
 <div class="two">
   <div class="card"><h3>Good fit</h3>
     <ul>
+      <li>The author, and advanced users in Taiwan who already use a CLI AI agent (Claude Code, Codex CLI and the like)</li>
       <li>One person using several AI agents who needs long-term handoffs</li>
       <li>You want doing and reviewing split and red lines guarded</li>
       <li>Your data must last; you want plain text and no vendor lock-in</li>
-      <li>No coding needed; installing and daily operation are left to the AI</li>
+      <li>No programming, but you need to open a terminal and read the AI's reports; installing and daily operation are left to the AI</li>
       <li>(If you open Claude Code in a terminal, Remote Control lets you read the screen and keep giving instructions from a phone or a browser on another computer.)</li>
     </ul></div>
   <div class="card"><h3>Not a fit</h3>
@@ -226,7 +227,7 @@ footer { border-top: 1px solid var(--line); padding: 28px 0 48px; color: var(--m
 </ul>
 <p>So the AIs assign, review, cross-review, execute and hand off among themselves. You do not need to watch: the state is on the cards, open <code>20_shared/20_work/cards/</code> any time.</p>
 <p>Before spending money, publishing, pushing online or deleting for good, the AI stops and asks; it goes ahead only with your one-time consent. Not happy with a result? Send it back with a reason on the card, and the AI fixes it.</p>
-<p class="note">The skeleton has no tools; run the flow above by hand with the rulebook and card template. For guard programs and checks, use the full edition.</p>
+<p class="note">The skeleton ships only a dependency-free self-check, <code>check.py</code>, and no card tools; run the flow above by hand with the rulebook and card template. For guard programs and checks, use the full edition.</p>
 </section>
 
 <section id="mine" aria-labelledby="h-mine">
@@ -350,7 +351,7 @@ cd my-crew</code></pre></div>
   <tbody>
     <tr><th scope="row"><code>fujie</code></th><td>Full edition: full rulebook, settings tables, command-line tools, skills, tests, card templates, this page. Company, personal and project folders ship empty with a README.</td><td>Anyone who wants the ready-made way of working</td></tr>
     <tr><th scope="row"><code>fujie-claude-code</code></th><td>Optional: Claude Code launchers, hooks, watchers and settings, laid over the full edition.</td><td>Claude Code users</td></tr>
-    <tr><th scope="row"><code>fujie-skeleton</code></th><td>Skeleton: rulebook structure with a few sample rules, role table, card template, empty folders. No tools. Template repo.</td><td>Anyone who wants to build their own and fill it in</td></tr>
+    <tr><th scope="row"><code>fujie-skeleton</code></th><td>Skeleton: rulebook structure with a few sample rules, role table, card template, empty folders. Only a dependency-free self-check, <code>check.py</code>. Template repo.</td><td>Anyone who wants to build their own and fill it in</td></tr>
   </tbody>
 </table>
 </div>
@@ -391,7 +392,7 @@ cd my-crew</code></pre></div>
 <p>For fast parallel output, pick Projects; for traceability, split doing and reviewing, guarded red lines and no vendor lock-in, pick fujie; the two can be used together. Item-by-item comparison: <a href="https://github.com/chiyulo-ai/fujie/blob/main/docs/claude-projects.zh-TW.html">claude-projects.zh-TW.html</a> (Traditional Chinese, in the full package's <code>docs/</code>).</p>
 </section>
 
-<p class="note">The skeleton has no tools; most known limitations below are about the full edition's tools.</p>
+<p class="note">The skeleton ships only a dependency-free self-check, <code>check.py</code>; most known limitations below are about the full edition's tools.</p>
 <section id="limits" aria-labelledby="h-limits">
 <h2 id="h-limits">Known limitations</h2>
 <ul>
