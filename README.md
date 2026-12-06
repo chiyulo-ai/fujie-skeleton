@@ -54,6 +54,8 @@ By hand: **Use this template** and clone (no GitHub account: `git clone https://
 5. 每件事 1 張卡：複製 `20_shared/20_work/cards/_template.md`，範例見 `L0002_example-readme.md`；卡號往上編（L0003…），檔名 `<id>_<name>.md`，檔頭的 `<…>` 佔位要填完，不然自檢 FAIL。
 6. 資料夾：公司 `30_workspace/10_company/`、個人 `30_workspace/20_personal/`、專案 `30_workspace/30_projects/<分類>/<名稱>/`；區規則從 `30_workspace/_zone-template/rules.md` 起手。
 
+卡建好後，對 AI 說第一句，例如：「照 START-HERE 讀，做卡 L0003」。
+
 ## 已知限制 Known limitations
 - 沒有規則的程式檢查：規則只在你的 AI 讀了並照做時有效；`20_shared/30_tools/check/check.py` 只查連結、檔頭、份數。守門、檢查、卡工具在完整版。
 - `.gitattributes` 是 `* -text`：git 照原樣存檔、不轉行尾；要轉就改它。
