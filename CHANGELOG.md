@@ -10,7 +10,7 @@ One section per release, newest first. Each has: changes, migration steps, known
 ## 未發布 Unreleased
 ### 變更 Changes
 - 新增 `CHANGELOG.md`（本檔）。原因：使用者 2026-12-06 10:02 要每個大改動記原因與變更紀錄；本包原本沒有變更紀錄。
-- 新增 `.gitignore`（OS 雜檔、scratch、回收夾、`__pycache__/`、`*.log`）。原因：3 包中本包與 fujie-claude-code 沒有 ignore 檔，日後易誤提交雜檔。
+- 新增 `.gitignore`（OS 雜檔、scratch、`__pycache__/`、`*.log`）。原因：3 包中本包與 fujie-claude-code 沒有 ignore 檔，日後易誤提交雜檔。
 - `README.md` 方案比較表改列 3 包（加 fujie-claude-code 欄與「單獨能用」列）。原因：使用者 2026-12-06 09:57 定 3 包全列；原表只比骨架與完整版。
 
 ### 遷移步驟 Migration steps
