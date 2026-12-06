@@ -1,4 +1,4 @@
-"""check.py - read-only self-check of this skeleton: relative links resolve, rulebook headers are complete, rulebook part count.
+"""check.py - read-only self-check of this skeleton: relative links resolve, headers are complete, cards have no header placeholders, rulebook part count.
 Usage: python 20_shared/30_tools/check/check.py [--root DIR] [--parts N]
 Exit codes: 0 no problems; 1 problems found; 2 failed midway (e.g. root not found).
 """
@@ -12,6 +12,9 @@ PARTS = 28  # 5 volumes, 28 parts (10_rulebook/README.md)
 REQUIRED_KEYS = ("type", "title", "status")
 SECTIONS = ("Brief", "Core", "Reference")
 HEADER_DIRS = ("10_rulebook", "20_shared")
+CARDS_DIR = "20_shared/20_work/cards"
+TEMPLATE_PREFIX = "_template"  # templates keep their placeholders on purpose
+PLACEHOLDER = re.compile(r"<[^<>\n]+>")
 LINK_SUFFIXES = (".md", ".html")
 MD_LINK = re.compile(r"\]\(([^)\s]+)\)")
 HTML_LINK = re.compile(r"""(?:href|src)="([^"]+)\"""")
@@ -75,6 +78,21 @@ def check_headers(root):
     return bad
 
 
+def check_cards(root):
+    bad = []
+    base = root / CARDS_DIR
+    if not base.is_dir():
+        return bad
+    for p in files(base, (".md",)):
+        if p.name.startswith(TEMPLATE_PREFIX):
+            continue
+        m = FRONT.match(p.read_text(encoding="utf-8"))
+        found = PLACEHOLDER.findall(m.group(1)) if m else []
+        if found:
+            bad.append(f"{p.relative_to(root).as_posix()} 檔頭還有佔位 {'、'.join(dict.fromkeys(found))}")
+    return bad
+
+
 def is_part(root, p):
     base = root / "10_rulebook"
     if base not in p.parents:
@@ -105,7 +123,7 @@ def main():
         print(f"[{TOOL}] STOP 找不到骨架根目錄（要有 START-HERE.md 與 10_rulebook/）")
         return 2
     try:
-        problems = check_links(root) + check_headers(root)
+        problems = check_links(root) + check_headers(root) + check_cards(root)
         n = len(parts(root))
     except (OSError, UnicodeDecodeError) as e:
         print(f"[{TOOL}] FAIL 讀檔失敗：{e}")
@@ -117,7 +135,7 @@ def main():
     if problems:
         print(f"[{TOOL}] FAIL 共 {len(problems)} 項")
         return 1
-    print(f"[{TOOL}] OK 連結、檔頭、規章 {n} 份皆通過")
+    print(f"[{TOOL}] OK 連結、檔頭、卡檔頭、規章 {n} 份皆通過")
     return 0
 
 

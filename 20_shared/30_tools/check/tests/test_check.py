@@ -76,6 +76,21 @@ class CheckTest(unittest.TestCase):
         self.assertEqual(code, 1)
         self.assertIn("_template.md 沒有 front matter", out)
 
+    def test_card_header_placeholder_fails(self):
+        cards = self.root / "20_shared" / "20_work" / "cards"
+        cards.mkdir(parents=True)
+        tpl = "---\ntype: Card\nid: <id>\ntitle: <title>\nstatus: todo\n---\n## Goal\n<1 line>\n"
+        (cards / "_template.md").write_text(tpl, encoding="utf-8")
+        (cards / "_template-lead.md").write_text(tpl, encoding="utf-8")
+        self.assertEqual(run(self.root)[0], 0)
+        (cards / "L0003_my-first.md").write_text(tpl, encoding="utf-8")
+        code, out = run(self.root)
+        self.assertEqual(code, 1)
+        self.assertIn("L0003_my-first.md 檔頭還有佔位 <id>、<title>", out)
+        filled = tpl.replace("<id>", "L0003").replace("<title>", "First")
+        (cards / "L0003_my-first.md").write_text(filled, encoding="utf-8")
+        self.assertEqual(run(self.root)[0], 0, "body placeholders are not checked")
+
     def test_part_section_order_fails(self):
         p = self.root / "10_rulebook" / "00_general" / "p00.md"
         p.write_text(PART.replace("## Core\n\n## Reference", "## Reference\n\n## Core"), encoding="utf-8")
@@ -100,6 +115,8 @@ class CheckTest(unittest.TestCase):
         self.assertEqual(check.REQUIRED_KEYS, ("type", "title", "status"))
         self.assertEqual(check.SECTIONS, ("Brief", "Core", "Reference"))
         self.assertEqual(check.HEADER_DIRS, ("10_rulebook", "20_shared"))
+        self.assertEqual(check.CARDS_DIR, "20_shared/20_work/cards")
+        self.assertEqual(check.TEMPLATE_PREFIX, "_template")
 
 
 if __name__ == "__main__":
