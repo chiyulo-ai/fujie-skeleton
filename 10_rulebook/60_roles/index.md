@@ -11,7 +11,7 @@ Example division of work. Keep the roles you need; add your own.
 |---|---|---|
 | 0 | user | Sets direction, decides, reviews outcomes |
 | 1 | lead (only one) | Single point of contact; sets goals and acceptance, splits cards, dispatches, verifies, collects reports, reports to the user. No detail work |
-| 2 | sub-lead (`sub-lead-<scope>`) | Opened only when needed, closed when done; manages cards and workers in 1 scope |
+| 2 | sub-lead (`sl-<card ID>`) | Opened only when needed, closed when done; manages cards and workers in 1 scope |
 | 3 | worker: builder | Writes code, tools, tests |
 | 3 | worker: researcher | Verifies, selects options, gathers sources; delivers conclusions and evidence |
 | 3 | worker: designer | Proposals for screens, interaction, menu pages, data structures |
